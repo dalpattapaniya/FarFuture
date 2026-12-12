@@ -5,39 +5,93 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>FarFuture</title>
     <style>
+      @font-face {
+        font-family: "Geist";
+        src: url("assets/fonts/Geist-SemiBold.woff2") format("woff2");
+        font-style: normal;
+        font-weight: 600;
+        font-display: swap;
+      }
+
       body {
-        display: grid;
         min-height: 100vh;
-        min-height: 100svh;
         margin: 0;
-        place-items: center;
-        background: #f6f4ef;
-        color: #1b1b19;
+        background: #fafaf8;
+        color: #171717;
         font-family: system-ui, sans-serif;
-        text-align: center;
       }
 
       main {
-        padding: 1.5rem;
+        box-sizing: border-box;
+        display: flex;
+        flex-direction: column;
+        justify-content: flex-end;
+        min-height: 100vh;
+        min-height: 100svh;
+        max-width: 96rem;
+        margin-inline: auto;
+        padding: clamp(1.25rem, 4vw, 4rem);
+      }
+
+      .wordmark {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: baseline;
+        justify-content: space-between;
+        gap: 0.75rem 2rem;
       }
 
       h1 {
         margin: 0;
-        font-size: clamp(2.5rem, 12vw, 7rem);
+        font-family: "Geist", system-ui, sans-serif;
+        font-size: clamp(2.75rem, 13vw, 11rem);
         font-weight: 600;
-        letter-spacing: -0.06em;
+        line-height: 0.95;
+        letter-spacing: -0.045em;
       }
 
-      p {
-        margin: 0.5rem 0 0;
-        color: #595750;
+      .studio-details {
+        display: grid;
+        gap: 0.375rem;
+        margin: 0;
+        color: #565651;
+        font-family: ui-monospace, monospace;
+        font-size: 0.8125rem;
+      }
+
+      .studio-details span {
+        letter-spacing: 0.06em;
+        text-transform: uppercase;
+      }
+
+      .studio-details a {
+        color: inherit;
+        text-underline-offset: 0.2em;
+      }
+
+      @media (prefers-reduced-motion: no-preference) {
+        .wordmark {
+          animation: wordmark-enter 700ms ease-out;
+        }
+      }
+
+      @keyframes wordmark-enter {
+        from {
+          opacity: 0;
+          transform: translateY(0.5rem);
+        }
       }
     </style>
   </head>
   <body>
     <main>
-      <h1>FarFuture</h1>
-      <p>Studio</p>
+      <div class="wordmark">
+        <h1>FarFuture</h1>
+        <p class="studio-details">
+          <span>Studio</span>
+          <a href="mailto:hello@farfuture.studio">hello@farfuture.studio</a>
+        </p>
+      </div>
     </main>
   </body>
 </html>
