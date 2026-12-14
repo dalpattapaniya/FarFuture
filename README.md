@@ -1,6 +1,6 @@
 # FarFuture
 
-FarFuture’s studio website: a single screen with no page scroll. To preview it, serve the folder (for example `python3 -m http.server`) and open it in a browser.
+FarFuture’s studio website, live at https://farfuture.studio: a single screen with no page scroll. To preview it locally, serve the folder (for example `python3 -m http.server`) and open it in a browser.
 
 ## Work reel
 
@@ -15,16 +15,31 @@ The cards are Tessera UI component demos: Holographic Sticker, Ambient Weather, 
 
 ## SEO and link previews
 
-Search and sharing details live in the `<head>` of `index.html`, so none of them add text to the page:
+None of this adds text to the homepage:
 
-- the title and description
-- a canonical URL
-- Open Graph and Twitter tags for link previews
-- JSON-LD structured data describing the studio
+- **`<head>` of `index.html`:** the title and description, a canonical URL, robots preview settings, Open Graph and Twitter tags, and JSON-LD structured data for the studio, the page and each work video (so the videos can appear in Google video results).
+- **`sitemap.xml`:** the homepage, plus its preview image and the six videos.
+- **`robots.txt`:** allows everyone, including AI assistants.
+- **`llms.txt`:** a plain-text summary of the studio for AI assistants like ChatGPT and Perplexity.
+- **`404.html`:** unknown URLs get a real 404 instead of a copy of the homepage.
+- **`_headers`:** Cloudflare headers that keep `farfuture.pages.dev` and preview deployments out of search, and cache assets for a week.
+- **`site.webmanifest` and `assets/icons/`:** the icons. They're a Geist "F".
+- **`<32 hex characters>.txt`:** the IndexNow key, which lets the deploy script notify Bing and other engines of changes.
 
-`robots.txt` and `sitemap.xml` sit at the root. Everything assumes the site lives at `https://farfuture.studio/`, so update those URLs if the domain differs.
+Everything assumes the site lives at `https://farfuture.studio/` and the Pages project is `farfuture`.
 
-`assets/og.jpg` is the 1200×630 link-preview image: a screenshot of the homepage. Retake it after changing the header or the cards. The icons in `assets/icons/` are a Geist "F".
+`assets/og.jpg` is the 1200×630 link-preview image: a screenshot of the homepage. Retake it after changing the header or the cards.
+
+## Deploying
+
+The site is on Cloudflare Pages. It isn't connected to GitHub yet, so pushing doesn't deploy. To deploy the committed site:
+
+```
+npx wrangler login      # once
+./scripts/deploy.sh
+```
+
+To deploy on every push instead, create a Pages project connected to this GitHub repo (no build command, output directory `/`) and move the `farfuture.studio` domain to it.
 
 ## Adding work
 

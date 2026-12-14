@@ -1,6 +1,66 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1"
+        xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
   <url>
     <loc>https://farfuture.studio/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <image:image>
+      <image:loc>https://farfuture.studio/assets/og.jpg</image:loc>
+    </image:image>
+    <video:video>
+      <video:thumbnail_loc>https://farfuture.studio/assets/work/holographic-sticker.webp</video:thumbnail_loc>
+      <video:title>Holographic Sticker, by FarFuture</video:title>
+      <video:description>Die-cut foil stickers that catch rainbow light as you tilt the phone and peel up off the screen when you hold them.</video:description>
+      <video:content_loc>https://farfuture.studio/assets/work/holographic-sticker.mp4</video:content_loc>
+      <video:duration>13</video:duration>
+      <video:publication_date>2026-12-14T00:00:00+05:30</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://farfuture.studio/assets/work/ambient-weather.webp</video:thumbnail_loc>
+      <video:title>Ambient Weather, by FarFuture</video:title>
+      <video:description>Butterflies, rain, snow and falling leaves that land on your own views: water collects on cards, snow piles up, butterflies perch.</video:description>
+      <video:content_loc>https://farfuture.studio/assets/work/ambient-weather.mp4</video:content_loc>
+      <video:duration>30</video:duration>
+      <video:publication_date>2026-12-14T00:00:00+05:30</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://farfuture.studio/assets/work/fireworks.webp</video:thumbnail_loc>
+      <video:title>Fireworks, by FarFuture</video:title>
+      <video:description>Small, quiet fireworks for a purchase, a streak or a finished task, that never get in the way of your content.</video:description>
+      <video:content_loc>https://farfuture.studio/assets/work/fireworks.mp4</video:content_loc>
+      <video:duration>20</video:duration>
+      <video:publication_date>2026-12-14T00:00:00+05:30</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://farfuture.studio/assets/work/window-bloom.webp</video:thumbnail_loc>
+      <video:title>Window Bloom, by FarFuture</video:title>
+      <video:description>A garden of lilies, cosmos and daisies seen through textured glass. Petals against the pane stay sharp; the rest melts into the light.</video:description>
+      <video:content_loc>https://farfuture.studio/assets/work/window-bloom.mp4</video:content_loc>
+      <video:duration>20</video:duration>
+      <video:publication_date>2026-12-14T00:00:00+05:30</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://farfuture.studio/assets/work/scratch-card.webp</video:thumbnail_loc>
+      <video:title>Scratch Card, by FarFuture</video:title>
+      <video:description>A gold-leaf scratch ticket. Rub the foil away with your finger and it tears, cracks and flakes like the real thing.</video:description>
+      <video:content_loc>https://farfuture.studio/assets/work/scratch-card.mp4</video:content_loc>
+      <video:duration>22</video:duration>
+      <video:publication_date>2026-12-14T00:00:00+05:30</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://farfuture.studio/assets/work/waving-flag.webp</video:thumbnail_loc>
+      <video:title>Waving Flag, by FarFuture</video:title>
+      <video:description>A bunch of fabric flags fanned out from one edge of the screen, rippling in a slow wind.</video:description>
+      <video:content_loc>https://farfuture.studio/assets/work/waving-flag.mp4</video:content_loc>
+      <video:duration>15</video:duration>
+      <video:publication_date>2026-12-14T00:00:00+05:30</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
   </url>
 </urlset>

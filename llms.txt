@@ -1,0 +1,26 @@
+# FarFuture
+
+> FarFuture is a product design and development studio. We build your product like it’s ours: product strategy, UI/UX design and engineering, from first sketch to every release after.
+
+FarFuture works as a long-term product partner for founders and teams. It shapes, designs, builds and redesigns mobile and web apps, and stays on after launch for every release that follows.
+
+- Website: https://farfuture.studio/
+- Contact: hello@farfuture.studio
+
+## What we do
+
+- Product strategy: deciding what to build, what to cut and what comes next
+- UI and UX design, including design systems
+- Mobile app development for iOS and Android, including React Native
+- Web app development
+- App redesigns and revamps of existing products
+- Interaction design and motion: the details that make an app feel alive
+
+## Selected work
+
+- [Holographic Sticker](https://tesseraui.in/components/holographic-sticker): die-cut foil stickers that catch rainbow light as you tilt the phone and peel up off the screen when you hold them.
+- [Ambient Weather](https://tesseraui.in/components/ambient-weather): butterflies, rain, snow and falling leaves that land on your own views.
+- [Fireworks](https://tesseraui.in/components/fireworks): small, quiet fireworks for a purchase, a streak or a finished task.
+- [Window Bloom](https://tesseraui.in/components/window-bloom): a garden of lilies, cosmos and daisies seen through textured glass.
+- [Scratch Card](https://tesseraui.in/components/scratch-card): a gold-leaf scratch ticket that tears, cracks and flakes as you rub it.
+- [Waving Flag](https://tesseraui.in/components/waving-flag): fabric flags fanned out from one edge of the screen, rippling in a slow wind.

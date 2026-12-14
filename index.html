@@ -5,26 +5,35 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>FarFuture | Product design & development studio</title>
     <meta name="description" content="We build your product like it’s ours: product strategy, UI/UX design and development, from first sketch to every release after.">
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
     <link rel="canonical" href="https://farfuture.studio/">
     <meta name="theme-color" content="#fafaf8">
+    <meta name="author" content="FarFuture">
 
-    <link rel="icon" href="assets/icons/favicon-48.png" sizes="48x48" type="image/png">
-    <link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
-    <link rel="preload" href="assets/fonts/Geist-SemiBold.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="icon" href="/assets/icons/favicon-48.png" sizes="48x48" type="image/png">
+    <link rel="icon" href="/assets/icons/icon-192.png" sizes="192x192" type="image/png">
+    <link rel="apple-touch-icon" href="/assets/icons/apple-touch-icon.png">
+    <link rel="manifest" href="/site.webmanifest">
+    <link rel="preload" href="/assets/fonts/Geist-SemiBold.woff2" as="font" type="font/woff2" crossorigin>
 
     <!-- Link previews (WhatsApp, Telegram, Slack, LinkedIn, X) -->
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="FarFuture">
+    <meta property="og:locale" content="en_US">
     <meta property="og:url" content="https://farfuture.studio/">
     <meta property="og:title" content="FarFuture | We build your product like it’s ours">
     <meta property="og:description" content="Design and development, from first sketch to every release after.">
     <meta property="og:image" content="https://farfuture.studio/assets/og.jpg">
+    <meta property="og:image:type" content="image/jpeg">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
     <meta property="og:image:alt" content="FarFuture homepage: “We build your product like it’s ours” above a row of app demos on iPhones">
     <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="FarFuture | We build your product like it’s ours">
+    <meta name="twitter:description" content="Design and development, from first sketch to every release after.">
+    <meta name="twitter:image" content="https://farfuture.studio/assets/og.jpg">
 
-    <!-- Tells search engines who the studio is and what it does -->
+    <!-- Structured data: the studio, this page, and each work video (for Google video results) -->
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
@@ -33,29 +42,252 @@
             "@type": "WebSite",
             "@id": "https://farfuture.studio/#website",
             "name": "FarFuture",
+            "alternateName": "FarFuture Studio",
             "url": "https://farfuture.studio/",
-            "publisher": { "@id": "https://farfuture.studio/#studio" }
+            "inLanguage": "en",
+            "publisher": {
+              "@id": "https://farfuture.studio/#studio"
+            }
           },
           {
             "@type": "Organization",
             "@id": "https://farfuture.studio/#studio",
             "name": "FarFuture",
+            "alternateName": "FarFuture Studio",
             "url": "https://farfuture.studio/",
-            "logo": "https://farfuture.studio/assets/icons/icon-512.png",
+            "logo": {
+              "@type": "ImageObject",
+              "url": "https://farfuture.studio/assets/icons/icon-512.png",
+              "width": 512,
+              "height": 512
+            },
             "image": "https://farfuture.studio/assets/og.jpg",
             "email": "hello@farfuture.studio",
+            "contactPoint": {
+              "@type": "ContactPoint",
+              "contactType": "new business",
+              "email": "hello@farfuture.studio",
+              "availableLanguage": "English"
+            },
+            "areaServed": "Worldwide",
             "slogan": "We build your product like it’s ours.",
             "description": "FarFuture is a product design and development studio and a long-term partner to founders and teams: product strategy, UI and UX design, and engineering, from first sketch to every release after.",
             "knowsAbout": [
               "Product strategy",
               "Product design",
-              "UI and UX design",
+              "UI design",
+              "UX design",
+              "Design systems",
               "Mobile app development",
-              "iOS and Android apps",
+              "iOS app development",
+              "Android app development",
               "React Native",
               "Web app development",
               "App redesign",
-              "Interaction design and animation"
+              "Interaction design",
+              "Motion design"
+            ],
+            "makesOffer": [
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Product strategy",
+                  "provider": {
+                    "@id": "https://farfuture.studio/#studio"
+                  }
+                }
+              },
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "UI/UX design",
+                  "provider": {
+                    "@id": "https://farfuture.studio/#studio"
+                  }
+                }
+              },
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Mobile app development",
+                  "provider": {
+                    "@id": "https://farfuture.studio/#studio"
+                  }
+                }
+              },
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Web app development",
+                  "provider": {
+                    "@id": "https://farfuture.studio/#studio"
+                  }
+                }
+              },
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "App redesign",
+                  "provider": {
+                    "@id": "https://farfuture.studio/#studio"
+                  }
+                }
+              }
+            ]
+          },
+          {
+            "@type": "WebPage",
+            "@id": "https://farfuture.studio/#webpage",
+            "url": "https://farfuture.studio/",
+            "name": "FarFuture | Product design & development studio",
+            "description": "We build your product like it’s ours: product strategy, UI/UX design and development, from first sketch to every release after.",
+            "isPartOf": {
+              "@id": "https://farfuture.studio/#website"
+            },
+            "about": {
+              "@id": "https://farfuture.studio/#studio"
+            },
+            "primaryImageOfPage": {
+              "@type": "ImageObject",
+              "url": "https://farfuture.studio/assets/og.jpg",
+              "width": 1200,
+              "height": 630
+            },
+            "inLanguage": "en",
+            "mainEntity": {
+              "@id": "https://farfuture.studio/#work"
+            }
+          },
+          {
+            "@type": "ItemList",
+            "@id": "https://farfuture.studio/#work",
+            "name": "Selected work",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "item": {
+                  "@type": "VideoObject",
+                  "name": "Holographic Sticker, by FarFuture",
+                  "description": "Die-cut foil stickers that catch rainbow light as you tilt the phone and peel up off the screen when you hold them.",
+                  "thumbnailUrl": "https://farfuture.studio/assets/work/holographic-sticker.webp",
+                  "contentUrl": "https://farfuture.studio/assets/work/holographic-sticker.mp4",
+                  "uploadDate": "2026-12-14T00:00:00+05:30",
+                  "duration": "PT13S",
+                  "creator": {
+                    "@id": "https://farfuture.studio/#studio"
+                  },
+                  "publisher": {
+                    "@id": "https://farfuture.studio/#studio"
+                  },
+                  "isFamilyFriendly": true
+                }
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "item": {
+                  "@type": "VideoObject",
+                  "name": "Ambient Weather, by FarFuture",
+                  "description": "Butterflies, rain, snow and falling leaves that land on your own views: water collects on cards, snow piles up, butterflies perch.",
+                  "thumbnailUrl": "https://farfuture.studio/assets/work/ambient-weather.webp",
+                  "contentUrl": "https://farfuture.studio/assets/work/ambient-weather.mp4",
+                  "uploadDate": "2026-12-14T00:00:00+05:30",
+                  "duration": "PT30S",
+                  "creator": {
+                    "@id": "https://farfuture.studio/#studio"
+                  },
+                  "publisher": {
+                    "@id": "https://farfuture.studio/#studio"
+                  },
+                  "isFamilyFriendly": true
+                }
+              },
+              {
+                "@type": "ListItem",
+                "position": 3,
+                "item": {
+                  "@type": "VideoObject",
+                  "name": "Fireworks, by FarFuture",
+                  "description": "Small, quiet fireworks for a purchase, a streak or a finished task, that never get in the way of your content.",
+                  "thumbnailUrl": "https://farfuture.studio/assets/work/fireworks.webp",
+                  "contentUrl": "https://farfuture.studio/assets/work/fireworks.mp4",
+                  "uploadDate": "2026-12-14T00:00:00+05:30",
+                  "duration": "PT20S",
+                  "creator": {
+                    "@id": "https://farfuture.studio/#studio"
+                  },
+                  "publisher": {
+                    "@id": "https://farfuture.studio/#studio"
+                  },
+                  "isFamilyFriendly": true
+                }
+              },
+              {
+                "@type": "ListItem",
+                "position": 4,
+                "item": {
+                  "@type": "VideoObject",
+                  "name": "Window Bloom, by FarFuture",
+                  "description": "A garden of lilies, cosmos and daisies seen through textured glass. Petals against the pane stay sharp; the rest melts into the light.",
+                  "thumbnailUrl": "https://farfuture.studio/assets/work/window-bloom.webp",
+                  "contentUrl": "https://farfuture.studio/assets/work/window-bloom.mp4",
+                  "uploadDate": "2026-12-14T00:00:00+05:30",
+                  "duration": "PT20S",
+                  "creator": {
+                    "@id": "https://farfuture.studio/#studio"
+                  },
+                  "publisher": {
+                    "@id": "https://farfuture.studio/#studio"
+                  },
+                  "isFamilyFriendly": true
+                }
+              },
+              {
+                "@type": "ListItem",
+                "position": 5,
+                "item": {
+                  "@type": "VideoObject",
+                  "name": "Scratch Card, by FarFuture",
+                  "description": "A gold-leaf scratch ticket. Rub the foil away with your finger and it tears, cracks and flakes like the real thing.",
+                  "thumbnailUrl": "https://farfuture.studio/assets/work/scratch-card.webp",
+                  "contentUrl": "https://farfuture.studio/assets/work/scratch-card.mp4",
+                  "uploadDate": "2026-12-14T00:00:00+05:30",
+                  "duration": "PT22S",
+                  "creator": {
+                    "@id": "https://farfuture.studio/#studio"
+                  },
+                  "publisher": {
+                    "@id": "https://farfuture.studio/#studio"
+                  },
+                  "isFamilyFriendly": true
+                }
+              },
+              {
+                "@type": "ListItem",
+                "position": 6,
+                "item": {
+                  "@type": "VideoObject",
+                  "name": "Waving Flag, by FarFuture",
+                  "description": "A bunch of fabric flags fanned out from one edge of the screen, rippling in a slow wind.",
+                  "thumbnailUrl": "https://farfuture.studio/assets/work/waving-flag.webp",
+                  "contentUrl": "https://farfuture.studio/assets/work/waving-flag.mp4",
+                  "uploadDate": "2026-12-14T00:00:00+05:30",
+                  "duration": "PT15S",
+                  "creator": {
+                    "@id": "https://farfuture.studio/#studio"
+                  },
+                  "publisher": {
+                    "@id": "https://farfuture.studio/#studio"
+                  },
+                  "isFamilyFriendly": true
+                }
+              }
             ]
           }
         ]
@@ -64,7 +296,7 @@
     <style>
       @font-face {
         font-family: "Geist";
-        src: url("assets/fonts/Geist-SemiBold.woff2") format("woff2");
+        src: url("/assets/fonts/Geist-SemiBold.woff2") format("woff2");
         font-style: normal;
         font-weight: 600;
         font-display: swap;
