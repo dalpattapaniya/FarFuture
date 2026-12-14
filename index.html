@@ -3,7 +3,64 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>FarFuture</title>
+    <title>FarFuture | Product design & development studio</title>
+    <meta name="description" content="We build your product like it’s ours: product strategy, UI/UX design and development, from first sketch to every release after.">
+    <link rel="canonical" href="https://farfuture.studio/">
+    <meta name="theme-color" content="#fafaf8">
+
+    <link rel="icon" href="assets/icons/favicon-48.png" sizes="48x48" type="image/png">
+    <link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
+    <link rel="preload" href="assets/fonts/Geist-SemiBold.woff2" as="font" type="font/woff2" crossorigin>
+
+    <!-- Link previews (WhatsApp, Telegram, Slack, LinkedIn, X) -->
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="FarFuture">
+    <meta property="og:url" content="https://farfuture.studio/">
+    <meta property="og:title" content="FarFuture | We build your product like it’s ours">
+    <meta property="og:description" content="Design and development, from first sketch to every release after.">
+    <meta property="og:image" content="https://farfuture.studio/assets/og.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="FarFuture homepage: “We build your product like it’s ours” above a row of app demos on iPhones">
+    <meta name="twitter:card" content="summary_large_image">
+
+    <!-- Tells search engines who the studio is and what it does -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebSite",
+            "@id": "https://farfuture.studio/#website",
+            "name": "FarFuture",
+            "url": "https://farfuture.studio/",
+            "publisher": { "@id": "https://farfuture.studio/#studio" }
+          },
+          {
+            "@type": "Organization",
+            "@id": "https://farfuture.studio/#studio",
+            "name": "FarFuture",
+            "url": "https://farfuture.studio/",
+            "logo": "https://farfuture.studio/assets/icons/icon-512.png",
+            "image": "https://farfuture.studio/assets/og.jpg",
+            "email": "hello@farfuture.studio",
+            "slogan": "We build your product like it’s ours.",
+            "description": "FarFuture is a product design and development studio and a long-term partner to founders and teams: product strategy, UI and UX design, and engineering, from first sketch to every release after.",
+            "knowsAbout": [
+              "Product strategy",
+              "Product design",
+              "UI and UX design",
+              "Mobile app development",
+              "iOS and Android apps",
+              "React Native",
+              "Web app development",
+              "App redesign",
+              "Interaction design and animation"
+            ]
+          }
+        ]
+      }
+    </script>
     <style>
       @font-face {
         font-family: "Geist";
@@ -13,38 +70,64 @@
         font-display: swap;
       }
 
+      :root {
+        --page-x: clamp(1.25rem, 4.2vw, 4rem);
+        --reel-x: clamp(1rem, 1.9vw, 1.75rem);
+        --card-gap: 1.25rem;
+      }
+
+      html,
       body {
-        min-height: 100vh;
+        height: 100%;
+      }
+
+      body {
         margin: 0;
+        overflow: hidden;
         background: #fafaf8;
         color: #171717;
         font-family: system-ui, sans-serif;
       }
 
-      main {
+      .page {
         box-sizing: border-box;
-        display: flex;
-        flex-direction: column;
-        justify-content: flex-end;
-        min-height: 100vh;
-        min-height: 100svh;
-        max-width: 96rem;
-        margin-inline: auto;
-        padding: clamp(1.25rem, 4vw, 4rem);
+        display: grid;
+        grid-template-rows: auto 1fr;
+        height: 100vh;
+        height: 100svh;
+        padding-bottom: clamp(1rem, 2.8svh, 1.75rem);
       }
 
-      .wordmark {
+      header {
         display: flex;
         flex-wrap: wrap;
-        align-items: baseline;
+        align-items: end;
         justify-content: space-between;
-        gap: 0.75rem 2rem;
+        gap: 1.25rem 2rem;
+        padding: clamp(2rem, 7svh, 4.5rem) var(--page-x) 1.5rem;
+      }
+
+      .tagline span {
+        display: block;
+      }
+
+      .tagline span:first-child {
+        color: #171717;
+      }
+
+      .tagline {
+        margin: clamp(0.75rem, 2svh, 1.25rem) 0 0;
+        color: #565651;
+        font-size: clamp(1.125rem, 1.9vw, 1.625rem);
+        line-height: 1.3;
+        letter-spacing: -0.015em;
+        text-wrap: balance;
       }
 
       h1 {
         margin: 0;
         font-family: "Geist", system-ui, sans-serif;
-        font-size: clamp(2.75rem, 13vw, 11rem);
+        font-size: clamp(2.75rem, 7.5vw, 7rem);
         font-weight: 600;
         line-height: 0.95;
         letter-spacing: -0.045em;
@@ -70,28 +153,198 @@
       }
 
       @media (prefers-reduced-motion: no-preference) {
-        .wordmark {
-          animation: wordmark-enter 700ms ease-out;
+        header {
+          animation: enter 700ms ease-out;
         }
       }
 
-      @keyframes wordmark-enter {
+      @keyframes enter {
         from {
           opacity: 0;
           transform: translateY(0.5rem);
         }
       }
+
+      /* Work reel. Without JS (or with reduced motion) it's a plain horizontal scroller. */
+      .reel {
+        align-self: end;
+        height: min(53svh, 100%);
+        overflow-x: auto;
+        overflow-y: hidden;
+        padding-inline: var(--reel-x);
+        scrollbar-width: none;
+      }
+
+      .reel::-webkit-scrollbar {
+        display: none;
+      }
+
+      .reel.is-running {
+        overflow: hidden;
+        cursor: grab;
+        touch-action: pan-y;
+        user-select: none;
+      }
+
+      .reel.is-dragging {
+        cursor: grabbing;
+      }
+
+      .track {
+        display: flex;
+        gap: var(--card-gap);
+        width: max-content;
+        height: 100%;
+        margin: 0;
+        padding: 0;
+        list-style: none;
+      }
+
+      .reel.is-running .track {
+        padding-right: var(--reel-x);
+        will-change: transform;
+      }
+
+      .card {
+        flex: none;
+        height: 100%;
+        aspect-ratio: 488 / 520;
+      }
+
+      .card a {
+        position: relative;
+        box-sizing: border-box;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        height: 100%;
+        padding: 3rem 1rem 1.5rem;
+        overflow: hidden;
+        border-radius: 1.5rem;
+        background: #f0f0ec;
+        color: inherit;
+        text-decoration: none;
+        -webkit-user-drag: none;
+      }
+
+      .card a:focus-visible {
+        outline: 2px solid #171717;
+        outline-offset: -2px;
+      }
+
+      .card-title {
+        position: absolute;
+        top: 1.125rem;
+        left: 1.25rem;
+        color: #565651;
+        font-family: ui-monospace, monospace;
+        font-size: 0.75rem;
+        letter-spacing: 0.06em;
+        text-transform: uppercase;
+      }
+
+      .card video {
+        display: block;
+        width: auto;
+        max-width: 100%;
+        height: 100%;
+        object-fit: contain;
+        pointer-events: none;
+      }
     </style>
   </head>
   <body>
-    <main>
-      <div class="wordmark">
-        <h1>FarFuture</h1>
+    <div class="page">
+      <header>
+        <div class="brand">
+          <h1>FarFuture</h1>
+          <p class="tagline">
+            <span>We build your product like it’s ours.</span>
+            <span>Design and development, from first sketch to every release after.</span>
+          </p>
+        </div>
         <p class="studio-details">
           <span>Studio</span>
           <a href="mailto:hello@farfuture.studio">hello@farfuture.studio</a>
         </p>
-      </div>
-    </main>
+      </header>
+
+      <!--
+        Each work video ships in four formats, picked in order:
+        transparent HEVC (Safari), transparent VP9 (Chrome, Edge), AV1, then H.264.
+      -->
+      <main class="reel" aria-label="Selected work">
+        <ul class="track">
+          <li class="card">
+            <a href="https://tesseraui.in/components/holographic-sticker">
+              <span class="card-title">Holographic Sticker</span>
+              <video aria-hidden="true" poster="assets/work/holographic-sticker.webp" width="708" height="1444" muted loop playsinline preload="none">
+                <source src="assets/work/holographic-sticker.alpha.mov" type='video/quicktime; codecs="hvc1"'>
+                <source src="assets/work/holographic-sticker.alpha.webm" type="video/webm">
+                <source src="assets/work/holographic-sticker.av1.mp4" type='video/mp4; codecs="av01.0.08M.10"'>
+                <source src="assets/work/holographic-sticker.mp4" type="video/mp4">
+              </video>
+            </a>
+          </li>
+          <li class="card">
+            <a href="https://tesseraui.in/components/ambient-weather">
+              <span class="card-title">Ambient Weather</span>
+              <video aria-hidden="true" poster="assets/work/ambient-weather.webp" width="600" height="1226" muted loop playsinline preload="none">
+                <source src="assets/work/ambient-weather.alpha.mov" type='video/quicktime; codecs="hvc1"'>
+                <source src="assets/work/ambient-weather.alpha.webm" type="video/webm">
+                <source src="assets/work/ambient-weather.av1.mp4" type='video/mp4; codecs="av01.0.08M.10"'>
+                <source src="assets/work/ambient-weather.mp4" type="video/mp4">
+              </video>
+            </a>
+          </li>
+          <li class="card">
+            <a href="https://tesseraui.in/components/fireworks">
+              <span class="card-title">Fireworks</span>
+              <video aria-hidden="true" poster="assets/work/fireworks.webp" width="708" height="1444" muted loop playsinline preload="none">
+                <source src="assets/work/fireworks.alpha.mov" type='video/quicktime; codecs="hvc1"'>
+                <source src="assets/work/fireworks.alpha.webm" type="video/webm">
+                <source src="assets/work/fireworks.av1.mp4" type='video/mp4; codecs="av01.0.08M.10"'>
+                <source src="assets/work/fireworks.mp4" type="video/mp4">
+              </video>
+            </a>
+          </li>
+          <li class="card">
+            <a href="https://tesseraui.in/components/window-bloom">
+              <span class="card-title">Window Bloom</span>
+              <video aria-hidden="true" poster="assets/work/window-bloom.webp" width="708" height="1456" muted loop playsinline preload="none">
+                <source src="assets/work/window-bloom.alpha.mov" type='video/quicktime; codecs="hvc1"'>
+                <source src="assets/work/window-bloom.alpha.webm" type="video/webm">
+                <source src="assets/work/window-bloom.av1.mp4" type='video/mp4; codecs="av01.0.08M.10"'>
+                <source src="assets/work/window-bloom.mp4" type="video/mp4">
+              </video>
+            </a>
+          </li>
+          <li class="card">
+            <a href="https://tesseraui.in/components/scratch-card">
+              <span class="card-title">Scratch Card</span>
+              <video aria-hidden="true" poster="assets/work/scratch-card.webp" width="708" height="1452" muted loop playsinline preload="none">
+                <source src="assets/work/scratch-card.alpha.mov" type='video/quicktime; codecs="hvc1"'>
+                <source src="assets/work/scratch-card.alpha.webm" type="video/webm">
+                <source src="assets/work/scratch-card.av1.mp4" type='video/mp4; codecs="av01.0.08M.10"'>
+                <source src="assets/work/scratch-card.mp4" type="video/mp4">
+              </video>
+            </a>
+          </li>
+          <li class="card">
+            <a href="https://tesseraui.in/components/waving-flag">
+              <span class="card-title">Waving Flag</span>
+              <video aria-hidden="true" poster="assets/work/waving-flag.webp" width="708" height="1444" muted loop playsinline preload="none">
+                <source src="assets/work/waving-flag.alpha.mov" type='video/quicktime; codecs="hvc1"'>
+                <source src="assets/work/waving-flag.alpha.webm" type="video/webm">
+                <source src="assets/work/waving-flag.av1.mp4" type='video/mp4; codecs="av01.0.08M.10"'>
+                <source src="assets/work/waving-flag.mp4" type="video/mp4">
+              </video>
+            </a>
+          </li>
+        </ul>
+      </main>
+    </div>
+
+    <script src="assets/reel.js" defer></script>
   </body>
 </html>
